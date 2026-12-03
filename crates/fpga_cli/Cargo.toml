@@ -1,0 +1,9 @@
+[package]
+name = "fpga_cli"
+version.workspace = true
+edition.workspace = true
+
+[dependencies]
+clap = { workspace = true }
+fpga_app = { workspace = true }
+fpga_core = { workspace = true }

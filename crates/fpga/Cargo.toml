@@ -1,0 +1,24 @@
+[package]
+name = "fpga"
+version.workspace = true
+edition.workspace = true
+
+[[bin]]
+name = "fpga"
+path = "src/main.rs"
+
+[dependencies]
+fpga_core = { workspace = true }
+fpga_platform = { workspace = true }
+fpga_app = { workspace = true }
+fpga_cli = { workspace = true }
+fpga_vivado = { workspace = true, optional = true }
+fpga_verilator = { workspace = true, optional = true }
+fpga_openfpgaloader = { workspace = true, optional = true }
+fpga_serial = { workspace = true }
+
+[features]
+default = ["tool-vivado", "tool-verilator", "tool-openfpgaloader"]
+tool-vivado = ["dep:fpga_vivado"]
+tool-verilator = ["dep:fpga_verilator"]
+tool-openfpgaloader = ["dep:fpga_openfpgaloader"]

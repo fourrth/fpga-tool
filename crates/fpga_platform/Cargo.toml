@@ -1,0 +1,9 @@
+[package]
+name = "fpga_platform"
+version.workspace = true
+edition.workspace = true
+
+[dependencies]
+
+[dev-dependencies]
+tempfile = { workspace = true }

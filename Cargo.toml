@@ -1,0 +1,25 @@
+[workspace]
+resolver = "2"
+members = ["crates/*"]
+default-members = ["crates/fpga"]
+
+[workspace.package]
+version = "0.1.0"
+edition = "2021"
+
+[workspace.dependencies]
+clap = { version = "4.6", features = ["derive"] }
+serde = { version = "1", features = ["derive"] }
+toml = "0.8"
+thiserror = "2"
+serialport = { version = "4", features = ["usbportinfo-interface"] }
+tempfile = "3"
+
+fpga_core = { path = "crates/fpga_core" }
+fpga_app = { path = "crates/fpga_app" }
+fpga_cli = { path = "crates/fpga_cli" }
+fpga_platform = { path = "crates/fpga_platform" }
+fpga_serial = { path = "crates/fpga_serial" }
+fpga_vivado = { path = "crates/fpga_vivado" }
+fpga_verilator = { path = "crates/fpga_verilator" }
+fpga_openfpgaloader = { path = "crates/fpga_openfpgaloader" }

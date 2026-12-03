@@ -1,0 +1,9 @@
+[package]
+name = "fpga_openfpgaloader"
+version.workspace = true
+edition.workspace = true
+
+[dependencies]
+fpga_core = { workspace = true }
+fpga_app = { workspace = true }
+fpga_platform = { workspace = true }

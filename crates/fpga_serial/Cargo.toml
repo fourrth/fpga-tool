@@ -1,0 +1,9 @@
+[package]
+name = "fpga_serial"
+version.workspace = true
+edition.workspace = true
+
+[dependencies]
+fpga_app = { workspace = true }
+fpga_core = { workspace = true }
+serialport = { workspace = true }
